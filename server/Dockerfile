@@ -1,5 +1,5 @@
 # API do placar — Be Better at Math
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 # Python não escreve .pyc e não bufferiza a saída: o log aparece na hora
 # no `docker compose logs`.
